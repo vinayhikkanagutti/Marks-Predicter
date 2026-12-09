@@ -1,0 +1,6 @@
+{
+  "name": "EduPredict ML — Student Performance Prediction",
+  "description": "Full-stack machine learning platform for predicting student academic performance using Linear Regression, Decision Tree, Random Forest, and Logistic Regression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
